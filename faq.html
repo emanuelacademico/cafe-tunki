@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Preguntas Frecuentes (FAQ) | Café Tunki</title>
+  <meta name="description" content="Resuelve tus dudas sobre tipos de molienda, frescura del tueste, tiempos de envío en Lima y suscripciones de Café Tunki.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="navbar-tunki sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark container py-2" aria-label="Navegación principal">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <span class="logo-circulo" aria-hidden="true">CT</span>
+        <span>Café Tunki</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="menuPrincipal">
+        <ul class="navbar-nav gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalogo.html">Cafés</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+          <li class="nav-item"><a class="nav-link" href="testimonios.html">Testimonios</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="faq.html">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-5">
+    <section class="mb-4">
+      <span class="badge-eslogan mb-2">Centro de ayuda</span>
+      <h1 class="mb-2">Preguntas frecuentes</h1>
+      <p class="text-muted col-lg-8">Todo lo que necesitas saber para elegir tu molienda, conservar tus granos y programar tus envíos.</p>
+    </section>
+
+    <section class="col-lg-9" aria-label="Lista de preguntas frecuentes">
+      <div class="accordion" id="acordeonFaq">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+              ¿Qué tipo de molienda debo elegir para mi cafetera?
+            </button>
+          </h2>
+          <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#acordeonFaq">
+            <div class="accordion-body text-muted">
+              Si tienes molinillo en casa, te recomendamos pedir <strong>Grano entero</strong>. Si lo prefieres molido al momento: elige <strong>Prensa francesa</strong> (molienda gruesa), <strong>Filtro</strong> (molienda media para V60 o cafetera eléctrica) o <strong>Espresso</strong> (molienda fina para máquina espresso o cafetera Moka italiana).
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+              ¿Qué tan fresco llega el café que pido?
+            </button>
+          </h2>
+          <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#acordeonFaq">
+            <div class="accordion-body text-muted">
+              Tostamos todos los martes y viernes en Miraflores. Tu pedido se despacha dentro de los primeros 4 días posteriores al tueste y lleva la fecha exacta impresa en la etiqueta.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+              ¿Cómo debo conservar mi bolsa de café en casa?
+            </button>
+          </h2>
+          <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#acordeonFaq">
+            <div class="accordion-body text-muted">
+              Mantén el café dentro de su bolsa original con cierre hermético y válvula unidireccional en un lugar fresco, seco y alejado de la luz solar directa. Evita guardarlo en el refrigerador para que no absorba humedad ni olores.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+              ¿Puedo pausar o cambiar de origen en mi suscripción?
+            </button>
+          </h2>
+          <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#acordeonFaq">
+            <div class="accordion-body text-muted">
+              Sí. Nuestros planes mensual, quincenal y de oficina no tienen permanencia mínima; puedes cambiar entre Chanchamayo, Villa Rica, Pichanaki o blends antes de cada envío escribiéndonos desde la página de contacto.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-tunki py-4 mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <p class="mb-0 small">Café Tunki — Tostaduría en Miraflores, Lima. Proyecto académico (empresa ficticia).</p>
+      <div class="d-flex gap-3 small">
+        <a href="nosotros.html">Nosotros</a>
+        <a href="faq.html">Preguntas frecuentes</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/animaciones.js"></script>
+</body>
+</html>

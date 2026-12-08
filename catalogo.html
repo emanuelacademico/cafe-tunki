@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Cafés y Accesorios | Café Tunki</title>
+  <meta name="description" content="Explora nuestros cafés de especialidad de Chanchamayo, Villa Rica y Pichanaki, blends de la casa, accesorios y planes de suscripción en Lima.">
+  <meta name="keywords" content="catálogo café peruano, café Chanchamayo, Villa Rica honey, Pichanaki natural, suscripción café Lima">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="navbar-tunki sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark container py-2" aria-label="Navegación principal">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <span class="logo-circulo" aria-hidden="true">CT</span>
+        <span>Café Tunki</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="menuPrincipal">
+        <ul class="navbar-nav gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="catalogo.html">Cafés</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+          <li class="nav-item"><a class="nav-link" href="testimonios.html">Testimonios</a></li>
+          <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-5">
+    <section class="mb-4">
+      <span class="badge-eslogan mb-2">Tostado fresco cada semana</span>
+      <h1 class="mb-2">Nuestros cafés y accesorios</h1>
+      <p class="text-muted col-lg-8">Filtra por categoría o según el tipo de molienda que necesitas para tu cafetera en casa o tu cafetería.</p>
+    </section>
+
+    <section class="p-3 p-md-4 rounded-3 bg-white border mb-4" aria-label="Filtros del catálogo">
+      <form id="form-filtros-catalogo" class="row g-3 align-items-end">
+        <div class="col-12 col-md-5">
+          <label for="filtro-categoria" class="form-label fw-semibold">Filtrar por categoría</label>
+          <select id="filtro-categoria" class="form-select">
+            <option value="todas">Todas las categorías (12)</option>
+            <option value="Cafés de origen">Cafés de origen</option>
+            <option value="Blends de la casa">Blends de la casa</option>
+            <option value="Accesorios">Accesorios</option>
+            <option value="Suscripciones">Suscripciones</option>
+          </select>
+        </div>
+
+        <div class="col-12 col-md-5">
+          <label for="filtro-molienda" class="form-label fw-semibold">Filtrar por tipo de molienda</label>
+          <select id="filtro-molienda" class="form-select">
+            <option value="todas">Todas las moliendas</option>
+            <option value="Grano entero">Grano entero</option>
+            <option value="Filtro">Filtro (V60 / Cafetera eléctrica)</option>
+            <option value="Prensa francesa">Prensa francesa</option>
+            <option value="Espresso">Espresso / Moka</option>
+          </select>
+        </div>
+
+        <div class="col-12 col-md-2 d-grid">
+          <button type="button" id="btn-limpiar-filtros" class="btn btn-outline-secondary">Limpiar</button>
+        </div>
+      </form>
+
+      <p id="estado-catalogo" class="small text-muted mt-3 mb-0" role="status" aria-live="polite">
+        Cargando productos...
+      </p>
+    </section>
+
+    <section aria-label="Listado de productos">
+      <div id="contenedor-productos" class="grid-catalogo"></div>
+    </section>
+  </main>
+
+  <footer class="footer-tunki py-4 mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <p class="mb-0 small">Café Tunki — Tostaduría en Miraflores, Lima. Proyecto académico (empresa ficticia).</p>
+      <div class="d-flex gap-3 small">
+        <a href="nosotros.html">Nosotros</a>
+        <a href="faq.html">Preguntas frecuentes</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animaciones.js"></script>
+</body>
+</html>

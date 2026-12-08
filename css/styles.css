@@ -1,0 +1,587 @@
+/* =========================================
+   VARIABLES DE MARCA - CAFÉ TUNKI (WCAG AA)
+   ========================================= */
+:root {
+  --color-primario: #4A2C1A;     /* Marrón tostado: cabecera, botones */
+  --color-secundario: #2F6B4F;   /* Verde hoja: etiquetas y enlaces */
+  --color-acento: #E0A030;       /* Dorado: solo decorativo (no texto) */
+  --color-fondo: #FBF6EF;        /* Crema: fondo general */
+  --color-texto: #2A1E17;        /* Café oscuro: texto principal */
+  --color-blanco: #FFFFFF;
+
+  --fuente-titulos: 'Playfair Display', Georgia, serif;
+  --fuente-texto: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* =========================================
+   ESTILOS BASE (MOBILE-FIRST 320px+)
+   ========================================= */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: var(--fuente-texto);
+  line-height: 1.6;
+  margin: 0;
+  overflow-x: hidden; /* Evita desbordamiento horizontal en 320px */
+}
+
+h1, h2, h3, h4, .navbar-brand {
+  font-family: var(--fuente-titulos);
+  color: var(--color-primario);
+}
+
+/* Foco visible para navegación por teclado (R15) */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--color-secundario);
+  outline-offset: 2px;
+}
+
+/* =========================================
+   CABECERA Y NAVEGACIÓN (FLEXBOX)
+   ========================================= */
+.navbar-tunki {
+  background-color: var(--color-blanco);
+  border-bottom: 2px solid rgba(74, 44, 26, 0.1);
+}
+
+.logo-circulo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  font-family: var(--fuente-titulos);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.nav-link {
+  color: var(--color-texto);
+  font-weight: 500;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--color-secundario);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* =========================================
+   HERO BANNER (Inspirado en maqueta Fig. 1)
+   ========================================= */
+.hero-tunki {
+  background: linear-gradient(135deg, #3a2112 0%, var(--color-primario) 55%, #2f3b26 100%);
+  color: var(--color-blanco);
+  position: relative;
+  overflow: hidden;
+  padding: 3.5rem 1rem;
+}
+
+.hero-tunki h1 {
+  color: var(--color-blanco);
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.badge-eslogan {
+  display: inline-block;
+  background-color: var(--color-acento);
+  color: var(--color-texto); /* Contraste alto sobre dorado */
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+}
+
+.circulo-decorativo {
+  position: absolute;
+  bottom: -45px;
+  right: -35px;
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  background-color: var(--color-acento);
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+/* =========================================
+   BOTONES Y TARJETAS
+   ========================================= */
+.btn-tunki {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+  border: 2px solid var(--color-primario);
+  font-weight: 600;
+}
+
+.btn-tunki:hover {
+  background-color: #361f12;
+  color: var(--color-blanco);
+}
+
+.btn-tunki-claro {
+  background-color: var(--color-blanco);
+  color: var(--color-primario);
+  font-weight: 700;
+  border: none;
+}
+
+.btn-tunki-claro:hover {
+  background-color: var(--color-fondo);
+  color: var(--color-primario);
+}
+
+.card-categoria {
+  border: 1px solid rgba(74, 44, 26, 0.15);
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background-color: var(--color-blanco);
+  transition: transform 0.2s ease;
+}
+
+.card-categoria:hover {
+  transform: translateY(-4px);
+}
+
+.card-banner-superior {
+  height: 85px;
+  background: linear-gradient(90deg, var(--color-secundario), var(--color-primario));
+  border-bottom: 4px solid var(--color-acento);
+}
+
+/* =========================================
+   CSS GRID PARA CATÁLOGO Y GALERÍA (R06)
+   ========================================= */
+.grid-catalogo {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+/* =========================================
+   PIE DE PÁGINA
+   ========================================= */
+.footer-tunki {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+}
+
+.footer-tunki a {
+  color: var(--color-fondo);
+}
+
+/* =========================================
+   PUNTOS DE QUIEBRE RESPONSIVOS (R07)
+   ========================================= */
+@media (min-width: 768px) {
+  .hero-tunki {
+    padding: 4.5rem 2rem;
+  }
+  .hero-tunki h1 {
+    font-size: 2.75rem;
+  }
+  .grid-catalogo {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-tunki h1 {
+    font-size: 3.25rem;
+  }
+  .grid-catalogo {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+/* =========================================
+   MOSAICO DE GALERÍA CON CSS GRID (R06)
+   ========================================= */
+.grid-galeria {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.item-galeria {
+  background-color: var(--color-blanco);
+  border: 1px solid rgba(74, 44, 26, 0.15);
+  border-radius: 0.75rem;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.btn-abrir-lightbox {
+  border: none;
+  padding: 0;
+  background: none;
+  cursor: pointer;
+  overflow: hidden;
+  display: block;
+  width: 100%;
+}
+
+.btn-abrir-lightbox img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.btn-abrir-lightbox:hover img,
+.btn-abrir-lightbox:focus-visible img {
+  transform: scale(1.04);
+}
+
+/* Lightbox modal accesible (R10) */
+.lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(20, 12, 8, 0.9);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1080;
+  padding: 1rem;
+}
+
+.lightbox-overlay.abierto {
+  display: flex;
+}
+
+.lightbox-contenido {
+  background-color: var(--color-blanco);
+  border-radius: 0.75rem;
+  max-width: 780px;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.lightbox-contenido img {
+  width: 100%;
+  max-height: 65vh;
+  object-fit: contain;
+  background-color: #1c120c;
+}
+
+@media (min-width: 768px) {
+  .grid-galeria {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid-galeria {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* =========================================
+   ESTILOS DE IMÁGENES RESPONSIVAS (R14)
+   ========================================= */
+.img-categoria-card {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+  border-bottom: 3px solid var(--color-acento, #d49b35);
+}
+
+.img-seccion-destacada {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 0.75rem;
+  box-shadow: 0 6px 18px rgba(44, 24, 16, 0.12);
+}
+
+.galeria-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.galeria-card:hover img {
+  transform: scale(1.03);
+}
+
+/* =========================================
+   TEMA NEGRO EDITORIAL Y PORTADA PANORÁMICA
+   ========================================= */
+:root {
+  --color-primario: #141414;
+  --color-secundario: #262626;
+}
+
+/* Barra superior negra en todas las páginas */
+.navbar-tunki {
+  background-color: #141414 !important;
+  border-bottom: 1px solid #2b2b2b;
+}
+
+.navbar-tunki .navbar-brand,
+.navbar-tunki .nav-link {
+  color: #ffffff !important;
+}
+
+.navbar-tunki .nav-link:hover,
+.navbar-tunki .nav-link.active {
+  color: #e5a93c !important;
+}
+
+.logo-circulo {
+  background-color: #ffffff !important;
+  color: #141414 !important;
+}
+
+/* Botones negros en todo el sitio */
+.btn-tunki {
+  background-color: #141414 !important;
+  border-color: #141414 !important;
+  color: #ffffff !important;
+}
+
+.btn-tunki:hover,
+.btn-tunki:focus {
+  background-color: #333333 !important;
+  border-color: #333333 !important;
+  color: #ffffff !important;
+}
+
+/* Portada panorámica estilo editorial (index.html) */
+.hero-panoramico {
+  position: relative;
+  min-height: 480px;
+  background-image: linear-gradient(
+      to top,
+      rgba(15, 15, 15, 0.88) 0%,
+      rgba(15, 15, 15, 0.42) 55%,
+      rgba(15, 15, 15, 0.2) 100%
+    ),
+    url("../img/cafetal-chanchamayo.webp");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  color: #ffffff;
+}
+
+.hero-panoramico h1,
+.hero-panoramico p {
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
+}
+
+.franja-aviso-negra {
+  background-color: #141414;
+  color: #ffffff;
+  font-size: 0.92rem;
+  letter-spacing: 0.2px;
+}
+
+/* Barra inferior (footer) negra en todas las páginas */
+.footer-tunki {
+  background-color: #141414 !important;
+  color: #f1f1f1 !important;
+  border-top: 1px solid #2b2b2b;
+}
+
+.footer-tunki a {
+  color: #ffffff !important;
+}
+
+.footer-tunki a:hover {
+  color: #e5a93c !important;
+}
+
+/* =========================================
+   LIGHTBOX EDITORIAL DIVIDIDO (galeria.html)
+   ========================================= */
+.lightbox-editorial-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(10, 10, 10, 0.86);
+  backdrop-filter: blur(4px);
+  z-index: 1055;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.lightbox-editorial-backdrop[hidden] {
+  display: none !important;
+}
+
+.lightbox-editorial-dialog {
+  background-color: #ffffff;
+  color: #1a1a1a;
+  width: 100%;
+  max-width: 980px;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  max-height: 90vh;
+}
+
+.lightbox-col-imagen {
+  background-color: #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 360px;
+  max-height: 90vh;
+  overflow: hidden;
+}
+
+.lightbox-col-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.lightbox-col-info {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  background-color: #fcfaf7;
+}
+
+.lightbox-etiqueta {
+  display: inline-block;
+  background-color: #141414;
+  color: #e5a93c;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+}
+
+.lightbox-ficha-lista {
+  background-color: #ffffff;
+  border: 1px solid #e6dfd5;
+  border-radius: 0.65rem;
+  padding: 0.9rem 1rem;
+  font-size: 0.88rem;
+}
+
+@media (max-width: 767.98px) {
+  .lightbox-editorial-dialog {
+    grid-template-columns: 1fr;
+    max-height: 92vh;
+  }
+
+  .lightbox-col-imagen {
+    min-height: 220px;
+    max-height: 38vh;
+  }
+
+  .lightbox-col-info {
+    padding: 1.25rem;
+  }
+}
+/* =========================================
+   ANIMACIONES AL HACER CLIC EN LA PÁGINA
+   ========================================= */
+.tunki-click-ripple {
+  position: fixed;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid #d49b35;
+  background-color: rgba(212, 155, 53, 0.18);
+  transform: translate(-50%, -50%) scale(0.2);
+  pointer-events: none;
+  z-index: 9999;
+  animation: tunkiOndaExpandir 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.tunki-click-spark {
+  position: fixed;
+  width: 6px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: #3b2316;
+  box-shadow: 0 0 0 1px #d49b35;
+  transform: translate(-50%, -50%) scale(1);
+  pointer-events: none;
+  z-index: 9999;
+  animation: tunkiParticulaFlotar 0.75s ease-out forwards;
+}
+
+/* Micro-animación táctil al presionar tarjetas y botones */
+.card-categoria {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-categoria:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(20, 20, 20, 0.1);
+}
+
+.card-categoria:active,
+.btn-tunki:active,
+.btn:active {
+  transform: scale(0.97);
+}
+
+@keyframes tunkiOndaExpandir {
+  0% {
+    opacity: 0.95;
+    transform: translate(-50%, -50%) scale(0.2);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(3.4);
+  }
+}
+
+@keyframes tunkiParticulaFlotar {
+  0% {
+    opacity: 0.9;
+    transform: translate(-50%, -50%) scale(1) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(0.4) rotate(140deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tunki-click-ripple,
+  .tunki-click-spark {
+    display: none !important;
+  }
+
+  .card-categoria,
+  .btn-tunki,
+  .btn {
+    transition: none !important;
+    transform: none !important;
+  }
+}

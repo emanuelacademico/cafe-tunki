@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "nombre": "Chanchamayo Lavado (250 g)",
+    "categoria": "Cafés de origen",
+    "molienda": ["Grano entero", "Filtro", "Prensa francesa", "Espresso"],
+    "precio": 36.00,
+    "origen": "Chanchamayo, Junín",
+    "notas": "Chocolate con leche, panela y acidez cítrica suave.",
+    "imagen": "img/cafe-chanchamayo.webp",
+    "alt": "Bolsa de café de especialidad Chanchamayo lavado de 250 gramos"
+  },
+  {
+    "id": 2,
+    "nombre": "Villa Rica Honey (250 g)",
+    "categoria": "Cafés de origen",
+    "molienda": ["Grano entero", "Filtro", "Prensa francesa", "Espresso"],
+    "precio": 39.00,
+    "origen": "Villa Rica, Pasco",
+    "notas": "Miel de abeja, durazno maduro y cuerpo sedoso.",
+    "imagen": "img/cafe-villarica.webp",
+    "alt": "Bolsa de café de origen Villa Rica proceso honey de 250 gramos"
+  },
+  {
+    "id": 3,
+    "nombre": "Pichanaki Natural (250 g)",
+    "categoria": "Cafés de origen",
+    "molienda": ["Grano entero", "Filtro", "Prensa francesa"],
+    "precio": 38.00,
+    "origen": "Pichanaki, Junín",
+    "notas": "Frutos rojos, cacao nibs y aroma floral intenso.",
+    "imagen": "img/cafe-pichanaki.webp",
+    "alt": "Bolsa de café de especialidad Pichanaki natural de 250 gramos"
+  },
+  {
+    "id": 4,
+    "nombre": "Blend Desayuno (250 g)",
+    "categoria": "Blends de la casa",
+    "molienda": ["Grano entero", "Filtro", "Prensa francesa"],
+    "precio": 29.00,
+    "origen": "Selva Central",
+    "notas": "Balanceado, notas a nuez tostada y caramelo.",
+    "imagen": "img/blend-desayuno.webp",
+    "alt": "Empaque de Blend Desayuno Café Tunki de 250 gramos"
+  },
+  {
+    "id": 5,
+    "nombre": "Blend Espresso (250 g)",
+    "categoria": "Blends de la casa",
+    "molienda": ["Grano entero", "Espresso"],
+    "precio": 32.00,
+    "origen": "Chanchamayo y Villa Rica",
+    "notas": "Crema persistente, cacao amargo y avellana.",
+    "imagen": "img/blend-espresso.webp",
+    "alt": "Empaque de Blend Espresso Café Tunki de 250 gramos"
+  },
+  {
+    "id": 6,
+    "nombre": "Descafeinado de Altura (250 g)",
+    "categoria": "Blends de la casa",
+    "molienda": ["Grano entero", "Filtro", "Prensa francesa", "Espresso"],
+    "precio": 35.00,
+    "origen": "Chanchamayo, Junín",
+    "notas": "Proceso natural sin solventes, notas a malta y dulce de leche.",
+    "imagen": "img/cafe-descafeinado.webp",
+    "alt": "Bolsa de café descafeinado peruano de 250 gramos"
+  },
+  {
+    "id": 7,
+    "nombre": "Prensa Francesa 600 ml",
+    "categoria": "Accesorios",
+    "molienda": ["Prensa francesa"],
+    "precio": 85.00,
+    "origen": "Accesorio de preparación",
+    "notas": "Vidrio borosilicato resistente al calor con émbolo de acero inoxidable.",
+    "imagen": "img/prensa-francesa.webp",
+    "alt": "Prensa francesa de vidrio y acero inoxidable de 600 mililitros"
+  },
+  {
+    "id": 8,
+    "nombre": "Molinillo Manual de Muelas",
+    "categoria": "Accesorios",
+    "molienda": ["Grano entero"],
+    "precio": 120.00,
+    "origen": "Accesorio de preparación",
+    "notas": "Muelas cónicas de cerámica con ajuste de grosor para todo método.",
+    "imagen": "img/molinillo-manual.webp",
+    "alt": "Molinillo manual de café con cuerpo metálico"
+  },
+  {
+    "id": 9,
+    "nombre": "Filtros de Papel V60 (100 u.)",
+    "categoria": "Accesorios",
+    "molienda": ["Filtro"],
+    "precio": 22.00,
+    "origen": "Accesorio de preparación",
+    "notas": "Filtros cónicos blanqueados sin cloro para extracción limpia.",
+    "imagen": "img/filtros-v60.webp",
+    "alt": "Paquete de 100 filtros de papel cónicos tipo V60"
+  },
+  {
+    "id": 10,
+    "nombre": "Plan Mensual (1 bolsa de 250 g)",
+    "categoria": "Suscripciones",
+    "molienda": ["Grano entero", "Filtro", "Prensa francesa", "Espresso"],
+    "precio": 34.00,
+    "origen": "Envío mensual en Lima",
+    "notas": "Recibe una bolsa recién tostada cada mes con envío incluido en Lima.",
+    "imagen": "img/suscripcion-mensual.webp",
+    "alt": "Suscripción mensual de una bolsa de café recién tostado"
+  },
+  {
+    "id": 11,
+    "nombre": "Plan Quincenal (2 bolsas de 250 g)",
+    "categoria": "Suscripciones",
+    "molienda": ["Grano entero", "Filtro", "Prensa francesa", "Espresso"],
+    "precio": 62.00,
+    "origen": "Envío cada 15 días en Lima",
+    "notas": "Ideal para consumo diario en casa; elige origen o blend.",
+    "imagen": "img/suscripcion-quincenal.webp",
+    "alt": "Suscripción quincenal de dos bolsas de café de especialidad"
+  },
+  {
+    "id": 12,
+    "nombre": "Plan Oficina (1 kg mensual)",
+    "categoria": "Suscripciones",
+    "molienda": ["Grano entero", "Filtro", "Espresso"],
+    "precio": 110.00,
+    "origen": "Envío mensual para equipos",
+    "notas": "Cuatro bolsas de 250 g o bolsa de 1 kg para mantener fresca la oficina.",
+    "imagen": "img/suscripcion-oficina.webp",
+    "alt": "Paquete de suscripción de 1 kilogramo de café para oficinas"
+  }
+]
