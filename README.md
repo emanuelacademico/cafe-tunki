@@ -21,5 +21,6 @@ Proyecto final del curso **Desarrollo Web I** (IESTP «María Rosario Araoz Pint
 ## Declaración ética y uso de Inteligencia Artificial (R13)
 En cumplimiento de las normas del curso:
 1. **Imágenes:** Todas las fotografías del sitio son ilustraciones de referencia generadas con IA sin personas identificables ni marcas registradas, optimizadas a formato WebP.
-2. **Textos y código:** Se utilizó asistencia de IA para redactar las descripciones de los 12 ítems del catálogo, textos `alt` y estructura base del código. Todo el contenido fue revisado y verificado por el equipo para garantizar contraste WCAG AA, ausencia de promesas médicas o premios inventados, y cumplimiento estricto de los criterios de aceptación.
-3. **Testimonios:** Todos los testimonios mostrados en `testimonios.html` están rotulados explícitamente como ejemplos ficticios.
+2. **Textos y código:** Se utilizó asistencia de IA para redactar las descripciones de los 12 ítems del catálogo, textos `alt` y estructura base del código. Todo el contenido fue revisado y verificado por el equipo para
+3. garantizar contraste WCAG AA, ausencia de promesas médicas o premios inventados, y cumplimiento estricto de los criterios de aceptación.
+4. **Testimonios:** Todos los testimonios mostrados en `testimonios.html` están rotulados explícitamente como ejemplos ficticios.
